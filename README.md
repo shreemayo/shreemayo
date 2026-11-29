@@ -11,7 +11,7 @@ CS co-op student at the University of Waterloo. I build tools that make hard thi
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [MyStudyDeck](https://mystudydeck.vercel.app) ([code](https://github.com/shreemayo/bu111-midterm-deck)) | Study decks for BU111, MATH 135, MATH 137 and CS 135 under one account, with notes, practice questions, mock exams, AI marking and saved progress | JavaScript, Vercel serverless functions, Neon Postgres, JWT auth, Anthropic API |
+| [MyStudyDeck](https://mystudydeck.vercel.app) ([code](https://github.com/shreemayo/mystudydeck)) | Study decks for BU111, MATH 135, MATH 137 and CS 135 under one account, with notes, practice questions, mock exams, AI marking and saved progress | JavaScript, Vercel serverless functions, Neon Postgres, JWT auth, Anthropic API |
 | [Adala](https://adalaproject.org) | Water injustice mapping platform with user-made maps and a mapper community | Cloudflare |
 
 ## Hackathons
