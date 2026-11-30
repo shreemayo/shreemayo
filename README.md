@@ -1,10 +1,10 @@
 # Hi, I'm Shreemayi 👋
 
-CS student at the University of Waterloo. I'm into all things sustainability, artificial and human intelligence, and philosophy of mind.
+CS student at the University of Waterloo. I'm into all things sustainability, artificial/human intelligence, and building whimsy communities!
 
-- 📚 Building **[MyStudyDeck](https://mystudydeck.vercel.app)**, which makes learning frictionless for some of the hardest first-year Math, CS and Business courses at UWaterloo and Laurier (600+ users)
+- 📚 Building **[MyStudyDeck](https://mystudydeck.vercel.app)**, a study tool for some of the hardest first-year Math, CS and Business courses at UWaterloo and Laurier (600+ users)
 - 🌊 Built **[Adala](https://adalaproject.org)**, an open-source map of water contamination across Canada with 205+ cases, a community for mappers, and tools to build your own maps and systems
-- 🌱 In the past I've organized **Incubator Hacks**, a climate hackathon ($10,000+ raised, 300+ youth), written for The Stanford Daily, and spread my whimsy through a collection of strange little poems
+- 🌱 In the past I've organized **[Incubator Hacks](https://incubatorhacks.devpost.com)**, a climate hackathon ($10,000+ raised, 300+ youth), written for [The Stanford Daily](https://stanforddaily.com/author/shreemayikurup/), and *attempted* to build the Jubilee of Canada
 
 ## Projects
 
