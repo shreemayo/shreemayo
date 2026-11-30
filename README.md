@@ -17,7 +17,7 @@ CS student at the University of Waterloo. I'm into all things sustainability, ar
 
 | Project | What it does | Demo |
 | --- | --- | --- |
-| **Better** · Hack the 6ix 2026 | A social app for betting on your friends. Post a bet on anything ("Can Sam run a 7-minute mile?"), put real money on it, and see who your friends are backing. Half of every win goes to environmental charities. | [▶ Watch the demo](https://www.youtube.com/watch?v=PAPGDXPBIS8) |
+| **Better** · Hack the 6ix 2026 | A social app for betting on your friends. Post a bet on anything ("Can Sam run a 7-minute mile?"), put money on it, and see who your friends are backing. Half of every win goes to environmental charities. | [▶ Watch the demo](https://www.youtube.com/watch?v=PAPGDXPBIS8) |
 | **CareLens** | AI skin scanning app with two modes: everyday skincare insights and routine suggestions, and an urgent triage feature that flags serious skin issues so people know when to seek care. | [▶ Watch the demo](https://www.youtube.com/watch?v=bQfvVnxq56A) |
 
 ## Get in touch
